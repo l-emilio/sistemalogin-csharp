@@ -1,0 +1,72 @@
+﻿<Window x:Class="sistemalogin.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:gif="http://wpfanimatedgif.codeplex.com"
+        Title="Home - Sistema" 
+        Height="450" 
+        Width="600"
+        WindowStartupLocation="CenterScreen">
+    <Grid Background="#FFF5F7">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" Background="#FFB3C1" Padding="20,15">
+            <Grid>
+                <TextBlock Text="Bem-vindo ao Sistema!" 
+                           FontSize="22" 
+                           FontWeight="Bold" 
+                           Foreground="White"
+                           VerticalAlignment="Center"/>
+
+                <Button x:Name="btnSair" 
+                        Content="Sair" 
+                        HorizontalAlignment="Right"
+                        Width="100"
+                        Height="35"
+                        Background="#FF8FA3"
+                        Foreground="White"
+                        FontWeight="Bold"
+                        Cursor="Hand"
+                        Click="btnSair_Click"
+                        BorderThickness="0">
+                    <Button.Resources>
+                        <Style TargetType="Border">
+                            <Setter Property="CornerRadius" Value="5"/>
+                        </Style>
+                    </Button.Resources>
+                </Button>
+            </Grid>
+        </Border>
+
+        <StackPanel Grid.Row="1" VerticalAlignment="Center" HorizontalAlignment="Center">
+            <Border Background="White" 
+                    Padding="40,30" 
+                    CornerRadius="10" 
+                    BorderBrush="#FFD4DC" 
+                    BorderThickness="2">
+                <StackPanel>
+                    <TextBlock Text="Voce esta logado!" 
+                               FontSize="26" 
+                               HorizontalAlignment="Center"
+                               Margin="0,0,0,15"
+                               Foreground="#FF8FA3"
+                               FontWeight="SemiBold"/>
+
+                    <TextBlock Text="Esta e sua tela principal." 
+                               FontSize="16" 
+                               HorizontalAlignment="Center"
+                               Foreground="#A0A0A0"
+                               Margin="0,0,0,20"/>
+
+                    <Image gif:ImageBehavior.AnimatedSource="/Imagens/animacao.gif"
+                           Width="70" 
+                           Height="70"
+                           Stretch="Uniform"
+                           HorizontalAlignment="Center"/>
+                </StackPanel>
+            </Border>
+        </StackPanel>
+    </Grid>
+</Window>
